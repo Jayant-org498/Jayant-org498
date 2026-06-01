@@ -19,8 +19,8 @@ HTML | CSS | JavaScript | C Programming | PHP Basics | XML
 
 ### Portfolio Website
 A personal portfolio website to showcase my skills, resume, certificates and projects.  
-Live: https://jayant-org498.github.io/portfolio-website/
+Live: https://jayant-org498.github.io/Portfolio-website/
 
 ### Online Book Store
 A responsive online book store with search, category filter, cart and checkout popup.  
-Live: https://jayant-org498.github.io/online-book-store/
+Live: https://jayant-org498.github.io/Online-Book-Store/
