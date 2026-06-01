@@ -6,7 +6,7 @@
 
 ## 🔗 Links
 
-- Portfolio: https://jayant-org498.github.io/portfolio-website/
+- Portfolio: https://jayant-org498.github.io/Portfolio-website/
 - GitHub: https://github.com/Jayant-org498
 - LinkedIn: https://www.linkedin.com/in/jayant-jain-6467ba34a
 - Email: jayantjain2411@gmail.com
